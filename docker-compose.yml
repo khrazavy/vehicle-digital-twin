@@ -1,0 +1,21 @@
+services:
+  vehicle-twin-001:
+    build: .
+    environment:
+      - VEHICLE_ID=truck-001
+    ports:
+      - "8081:8081"
+
+  vehicle-twin-002:
+    build: .
+    environment:
+      - VEHICLE_ID=truck-002
+    ports:
+      - "8082:8082"
+
+  vehicle-twin-003:
+    build: .
+    environment:
+      - VEHICLE_ID=excavator-001
+    ports:
+      - "8083:8083"
